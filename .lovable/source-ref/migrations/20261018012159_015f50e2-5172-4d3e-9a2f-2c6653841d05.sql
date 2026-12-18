@@ -1,0 +1,1 @@
+ALTER TABLE public.store_settings ADD COLUMN IF NOT EXISTS header_layout text NOT NULL DEFAULT 'right', ADD COLUMN IF NOT EXISTS fab_mode text NOT NULL DEFAULT 'combined';

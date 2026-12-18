@@ -1,0 +1,13 @@
+import { strict as assert } from "node:assert";
+import { cartAvailabilityIssues } from "../src/lib/cart-availability";
+const item = { id: "p", key: "p|c|s", name: "منتج", slug: "p", price: 1, image: null, quantity: 2, colorValueId: "c", color: "أحمر", sizeValueId: "s", size: "كبير" };
+const product = { id: "p", stock: 10, status: true };
+const color = { id: "c", product_id: "p", name: "أحمر", stock: 2, is_available: true };
+const size = { id: "s", product_id: "p", name: "كبير", stock: 2, is_available: true };
+assert.deepEqual(cartAvailabilityIssues([item], [product], [color, size]), []);
+assert.match(cartAvailabilityIssues([item], [product], [{ ...color, is_available: false }, size]).join(), /اللون: أحمر/);
+assert.match(cartAvailabilityIssues([item], [product], [color, { ...size, stock: 1 }]).join(), /المقاس: كبير/);
+assert.match(cartAvailabilityIssues([item], [product], [size]).join(), /اللون: أحمر/);
+assert.match(cartAvailabilityIssues([item, { ...item, key: "other", sizeValueId: null }], [product], [color, size]).join(), /اللون: أحمر/);
+assert.match(cartAvailabilityIssues([item], [], [color, size]).join(), /الكمية غير متوفرة/);
+console.log("Cart option availability: 6 checks passed");

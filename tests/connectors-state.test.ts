@@ -1,0 +1,11 @@
+import { strict as assert } from "node:assert";
+import { connectorKey, connectorToggleSchema, initialConnectorState, canManageConnector } from "../src/lib/connectors-state";
+assert.equal(connectorKey, "lovable_connector_enabled");
+assert.equal(initialConnectorState.enabled, false);
+assert.deepEqual(connectorToggleSchema.parse({ enabled: true }), { enabled: true });
+assert.deepEqual(connectorToggleSchema.parse({ enabled: false }), { enabled: false });
+assert.equal(connectorToggleSchema.safeParse({ enabled: "true" }).success, false);
+assert.equal(canManageConnector(["admin"]), true);
+assert.equal(canManageConnector(["super_admin"]), true);
+for (const roles of [[], ["user"], ["editor"], ["viewer"]]) assert.equal(canManageConnector(roles), false);
+console.log("Connector preference defaults, boolean values and administrator roles verified");

@@ -1,0 +1,14 @@
+[
+ {"capability":"code","source":"TanStack Start app (archive)","outcome":"copied","status":"in_progress","next_action":"build and verify"},
+ {"capability":"schema","source":"old Supabase project (base schema missing from archive; rebuilt from generated types + migrations)","outcome":"migrate","status":"in_progress","next_action":"apply to Lovable Cloud"},
+ {"capability":"records","source":"old Supabase project","outcome":"migrate","status":"pending","next_action":"user exports CSV/JSON per table"},
+ {"capability":"auth identities","source":"Supabase Auth","outcome":"migrate","status":"pending","next_action":"user exports users (id,email); first-login reset"},
+ {"capability":"authorization","source":"user_roles/permissions/RLS","outcome":"migrate","status":"in_progress","next_action":"recreate policies"},
+ {"capability":"file bytes","source":"storage buckets store-images, store-media, product-images, order-receipts","outcome":"migrate","status":"pending","next_action":"buckets recreated; files need re-upload or Drive restore"},
+ {"capability":"AI gateway","source":"Lovable AI","outcome":"preserve","status":"in_progress","next_action":"LOVABLE_API_KEY provided by Cloud"},
+ {"capability":"WhatsApp/Meta/Resend/CallMeBot/Google Drive","source":"external providers","outcome":"preserve","status":"pending","next_action":"secrets / connectors at verification"},
+ {"capability":"public endpoints","source":"/api/public/track, /api/public/whatsapp/webhook, /api/auth/meta/callback, /api/public/jobs/cleanup-receipts, /api/cron/drive-sync","outcome":"preserve","status":"in_progress","next_action":"callback URLs change at cutover"},
+ {"capability":"schedules","source":"cron jobs on old project","outcome":"migrate","status":"pending","next_action":"recreate HTTP schedules after publish"},
+ {"capability":"cutover","source":"","outcome":"pending","status":"pending","next_action":"update Meta/WhatsApp webhook URLs after publish"},
+ {"capability":"verification","source":"","outcome":"pending","status":"pending","next_action":"build, routes, CRUD"}
+]

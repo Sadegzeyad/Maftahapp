@@ -1,0 +1,132 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792540987600,
+      "tag": "0000_auto_commission_on_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792543536624,
+      "tag": "0001_private_order_receipts_admin_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1792713214436,
+      "tag": "0002_store_banner_lighting",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1793836822755,
+      "tag": "0003_whatsapp_durable_connector_delivery",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1793837072957,
+      "tag": "0004_whatsapp_monotonic_delivery_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1794278116202,
+      "tag": "0005_ads_consent",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1794440628781,
+      "tag": "0006_create_suppliers",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1794440761136,
+      "tag": "0007_create_abandoned_carts",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1794441423980,
+      "tag": "0008_create_ad_drafts",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1794520429624,
+      "tag": "0009_create_connector_app_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1794613297134,
+      "tag": "0010_orders_user_owner",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1794686743773,
+      "tag": "0011_atomic_import_rows",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1794695380387,
+      "tag": "0012_store_media_admin_write",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1794697356366,
+      "tag": "0013_drive_operations",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1794698818222,
+      "tag": "0014_disable_public_admin_bootstrap",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1794699736999,
+      "tag": "0015_lock_order_tx_and_import_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1794713302155,
+      "tag": "0016_harden_roles_and_category_commission",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1795208503405,
+      "tag": "0017_store_watermark",
+      "breakpoints": true
+    }
+  ]
+}

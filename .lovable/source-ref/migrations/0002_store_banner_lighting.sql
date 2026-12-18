@@ -1,0 +1,2 @@
+ALTER TABLE public.store_settings ADD COLUMN IF NOT EXISTS banner_lighting integer NOT NULL DEFAULT 75 CHECK (banner_lighting BETWEEN 0 AND 100);
+GRANT SELECT (banner_lighting) ON public.store_settings TO anon, authenticated;

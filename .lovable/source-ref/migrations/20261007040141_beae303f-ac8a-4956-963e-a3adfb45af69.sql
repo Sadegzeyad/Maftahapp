@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "anyone can create order" ON public.orders;

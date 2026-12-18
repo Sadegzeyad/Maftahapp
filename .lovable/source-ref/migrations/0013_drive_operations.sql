@@ -1,0 +1,4 @@
+CREATE TABLE public.drive_media_operations (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), owner_id uuid NOT NULL, kind text NOT NULL, status text NOT NULL DEFAULT 'running', state jsonb NOT NULL DEFAULT '{}'::jsonb, expires_at timestamptz NOT NULL DEFAULT now() + interval '5 minutes', created_at timestamptz NOT NULL DEFAULT now(), updated_at timestamptz NOT NULL DEFAULT now());
+GRANT ALL ON public.drive_media_operations TO service_role;
+ALTER TABLE public.drive_media_operations ENABLE ROW LEVEL SECURITY;
+CREATE UNIQUE INDEX drive_media_one_running ON public.drive_media_operations ((status)) WHERE status = 'running';
